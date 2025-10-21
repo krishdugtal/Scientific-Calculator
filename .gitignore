@@ -1,3 +1,39 @@
+# IntelliJ IDEA project files
+.idea/
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+
+# Build directories
+/out/
+/target/
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# VS Code settings
+.vscode/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# Gradle/Maven wrapper and caches
+/.gradle
+/.mvn
+
+# Logs
+.log
+
+# Temporary files
+*~
+.#*
 # Compiled class file
 *.class
 
